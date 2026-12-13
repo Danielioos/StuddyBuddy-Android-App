@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+// Oldal térköz
+<dimen name="screen_padding">24dp</dimen>
+<dimen name="small_padding">8dp</dimen>
+<dimen name="medium_padding">16dp</dimen>
+<dimen name="large_padding">24dp</dimen>
+
+//Margók
+<dimen name="small_margin">8dp</dimen>
+<dimen name="medium_margin">16dp</dimen>
+<dimen name="large_margin">32dp</dimen>
+
+//Szövegméretek
+<dimen name="text_small">12sp</dimen>
+<dimen name="text_normal">16sp</dimen>
+<dimen name="text_large">20sp</dimen>
+<dimen name="text_title">28sp</dimen>
+
+//Kártyák
+<dimen name="card_padding">16dp</dimen>
+<dimen name="card_corner_radius">16dp</dimen>
+<dimen name="card_elevation">4dp</dimen>
+
+//Gombok
+<dimen name="button_height">48dp</dimen>
+<dimen name="button_corner_radius">12dp</dimen>
+
+</resources>

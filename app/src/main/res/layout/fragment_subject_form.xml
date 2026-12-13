@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fillViewport="true">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/screen_padding">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/add_subject"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_title"
+            android:textStyle="bold"
+            android:layout_marginBottom="6dp" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add meg a tantárgy adatait."
+            android:textColor="@color/text_secondary"
+            android:textSize="14sp"
+            android:layout_marginBottom="28dp" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tantárgy neve"
+            android:textColor="@color/text_primary"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+        <EditText
+            android:autofillHints="none"
+            android:id="@+id/editSubjectName"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:background="@drawable/bg_subject_card"
+            android:hint="Pl. Matematika"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:singleLine="true"
+            android:textColor="@color/text_primary"
+            android:textColorHint="@color/text_hint"
+            android:textSize="@dimen/text_normal"
+            android:inputType="textCapSentences" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tanár neve"
+            android:textColor="@color/text_primary"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="8dp" />
+        <EditText
+            android:autofillHints="none"
+            android:id="@+id/editSubjectTeacher"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:background="@drawable/bg_subject_card"
+            android:hint="Pl. Kovács Anna"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:singleLine="true"
+            android:textColor="@color/text_primary"
+            android:textColorHint="@color/text_hint"
+            android:textSize="@dimen/text_normal"
+            android:inputType="textCapWords" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tantárgy színe"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_large"
+            android:textStyle="bold"
+            android:layout_marginTop="28dp"
+            android:layout_marginBottom="4dp" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Válassz egy színt."
+            android:textColor="@color/text_secondary"
+            android:textSize="14sp"
+            android:layout_marginBottom="8dp" />
+        <RadioGroup
+            android:id="@+id/radioGroupSubjectColor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/colorBlue"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:buttonTint="@color/subject_blue"
+                android:checked="true"
+                android:text="Kék"
+                android:textColor="@color/text_primary"
+                android:textSize="15sp" />
+            <RadioButton
+                android:id="@+id/colorGreen"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:buttonTint="@color/subject_green"
+                android:text="Zöld"
+                android:textColor="@color/text_primary"
+                android:textSize="15sp" />
+            <RadioButton
+                android:id="@+id/colorRed"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:buttonTint="@color/subject_pink"
+                android:text="Rózsaszín"
+                android:textColor="@color/text_primary"
+                android:textSize="15sp" />
+            <RadioButton
+                android:id="@+id/colorPurple"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:buttonTint="@color/subject_purple"
+                android:text="Lila"
+                android:textColor="@color/text_primary"
+                android:textSize="15sp" />
+            <RadioButton
+                android:id="@+id/colorOrange"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:buttonTint="@color/subject_orange"
+                android:text="Narancs"
+                android:textColor="@color/text_primary"
+                android:textSize="15sp" />
+        </RadioGroup>
+        <Button
+            android:id="@+id/buttonSaveSubject"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/button_height"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="@color/primary"
+            android:text="@string/save"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textSize="@dimen/text_normal" />
+        <Button
+            android:id="@+id/buttonDeleteSubject"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/button_height"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="@color/surface"
+            android:text="Tantárgy törlése"
+            android:textAllCaps="false"
+            android:textColor="@color/error"
+            android:textSize="14sp"
+            android:visibility="gone" />
+    </LinearLayout>
+</ScrollView>

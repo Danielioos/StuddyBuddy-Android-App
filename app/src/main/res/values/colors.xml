@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+//Alapszínek
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+//Kiemelők
+    <color name="primary">#315C81</color>
+    <color name="primary_dark">#24435F</color>
+    <color name="primary_light">#E8F0F7</color>
+    <color name="accent">#36A6A0</color>
+    <color name="accent_light">#E2F4F2</color>
+
+//Hátterek
+    <color name="background">#F7F8FA</color>
+    <color name="surface">#FFFFFFFF</color>
+    <color name="card_background">#FFFFFFFF</color>
+
+//Szövegszínek
+    <color name="text_primary">#202124</color>
+    <color name="text_secondary">#666666</color>
+    <color name="text_hint">#999999</color>
+
+//Állapotjelzők
+    <color name="success">#4CAF50</color>
+    <color name="warning">#F4B740</color>
+    <color name="error">#D9534F</color>
+
+//Tantárgyszínek
+    <color name="subject_blue">#5C8DCE</color>
+    <color name="subject_green">#62A88F</color>
+    <color name="subject_purple">#9575CD</color>
+    <color name="subject_orange">#E6A15C</color>
+    <color name="subject_pink">#D982A5</color>
+    <color name="subject_teal">#55AAA5</color>
+
+</resources>

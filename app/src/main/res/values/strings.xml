@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+//Alkalmazás
+    <string name="app_name">StudyBuddy</string>
+
+//Főoldal -->
+    <string name="home_title">MAI FELADATOK</string>
+    <string name="home_subtitle">Tanulj szervezetten, haladj magabiztosan!</string>
+    <string name="quote_title">NAPI IDÉZET</string>
+    <string name="fallback_quote">A nagy célok kis, mindennapi lépésekkel kezdődnek.</string>
+    <string name="fallback_author">StudyBuddy</string>
+
+//Tantárgyak
+    <string name="subjects_title">Tantárgyaim</string>
+    <string name="subjects_subtitle">Rendszerezd a tantárgyaidat egy helyen.</string>
+    <string name="add_subject">Új tantárgy</string>
+    <string name="edit_subject">Tantárgy szerkesztése</string>
+    <string name="subject_name">Tantárgy neve</string>
+    <string name="subject_teacher">Tanár neve (nem kötelező)</string>
+    <string name="subject_color">Tantárgy színe</string>
+    <string name="subject_name_hint">Tantárgy neve</string>
+    <string name="teacher_name_hint">Tanár neve</string>
+    <string name="save">Mentés</string>
+    <string name="cancel">Mégse</string>
+    <string name="delete">Törlés</string>
+    <string name="search_subject">Keresés tantárgyak között</string>
+    <string name="search_subject_hint">Tantárgy keresése</string>
+    <string name="no_subjects">Még nincs hozzáadott tantárgy.</string>
+
+//Üzenetek
+    <string name="error_empty_subject_name">A tantárgy neve nem lehet üres!</string>
+    <string name="subject_saved">Tantárgy sikeresen mentve.</string>
+    <string name="subject_updated">A tantárgy módosítása sikerült.</string>
+    <string name="subject_deleted">Tantárgy törölve.</string>
+    <string name="delete_confirmation">Biztosan törölni szeretnéd ezt a tantárgyat?</string>
+    <string name="delete_subject_title">Tantárgy törlése</string>
+    <string name="save_subject_error">Nem sikerült menteni a tantárgyat. Próbáld újra!</string>
+    <string name="delete_subject_error">Nem sikerült törölni a tantárgyat. Próbáld újra!</string>
+    <string name="subject_delete_success">A tantárgy törlése sikerült.</string>
+
+//Általános szövegek
+    <string name="loading">Betöltés...</string>
+    <string name="error_generic">Hiba történt. Próbáld újra!</string>
+
+</resources>

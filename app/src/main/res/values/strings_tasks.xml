@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="menu_home">Kezdőlap</string>
+    <string name="menu_subjects">Tantárgyak</string>
+    <string name="menu_tasks">Feladatok</string>
+    <string name="menu_statistics">Statisztika</string>
+
+    <string name="task_screen_title">Feladataim</string>
+    <string name="add_task">Új feladat</string>
+    <string name="edit_task">Feladat szerkesztése</string>
+    <string name="task_title_hint">Feladat címe</string>
+    <string name="task_description_hint">Leírás (nem kötelező)</string>
+    <string name="task_subject_label">Tantárgy</string>
+    <string name="task_priority_label">Prioritás</string>
+    <string name="task_due_date">Határidő: %1$s</string>
+    <string name="task_completed">Teljesítve</string>
+    <string name="task_search_hint">Keresés cím, leírás vagy tantárgy szerint</string>
+    <string name="task_filter_status_label">Állapot</string>
+    <string name="task_filter_subject_label">Tantárgy</string>
+    <string name="task_sort_label">Rendezés</string>
+    <string name="filter_all_tasks">Minden feladat</string>
+    <string name="filter_open_tasks">Folyamatban</string>
+    <string name="filter_completed_tasks">Teljesített</string>
+    <string name="all_subjects">Minden tantárgy</string>
+    <string name="sort_due_date">Határidő szerint</string>
+    <string name="sort_priority">Prioritás szerint</string>
+    <string name="priority_low">Alacsony</string>
+    <string name="priority_medium">Közepes</string>
+    <string name="priority_high">Magas</string>
+    <string name="mark_complete">Megjelölés teljesítettként</string>
+    <string name="mark_incomplete">Megjelölés folyamatban lévőként</string>
+    <string name="no_tasks">Még nincs feladat. Adj hozzá egyet!</string>
+    <string name="no_subjects_for_task">Előbb adj hozzá egy tantárgyat!</string>
+    <string name="add_subject_for_task">Tantárgy létrehozása</string>
+    <string name="error_empty_task_title">A feladat címe nem lehet üres.</string>
+    <string name="task_saved">A feladat mentése sikerült.</string>
+    <string name="task_updated">A feladat módosítása sikerült.</string>
+    <string name="task_deleted">A feladat törölve.</string>
+    <string name="task_not_found">A feladat nem található.</string>
+    <string name="task_operation_error">Nem sikerült végrehajtani a műveletet. Próbáld újra!</string>
+    <string name="delete_task_title">Feladat törlése</string>
+    <string name="delete_task_confirmation">Biztosan törölni szeretnéd ezt a feladatot?</string>
+
+    <string name="home_today_label">Mai feladatok</string>
+    <string name="home_completion_label">Elvégzett feladatok aránya</string>
+    <string name="home_upcoming_title">Közelgő határidők</string>
+    <string name="home_upcoming_item">• %1$s - %2$s - %3$s</string>
+    <string name="no_upcoming_tasks">Nincs közelgő, nyitott határidejű feladat.</string>
+    <string name="home_add_task">Új feladat hozzáadása</string>
+    <string name="completion_percent">%1$d%%</string>
+
+    <string name="statistics_overview">Feladatok összesítése</string>
+    <string name="statistics_total">Összes feladat</string>
+    <string name="statistics_completed">Elvégzett feladatok</string>
+    <string name="statistics_remaining">Hátralévő feladatok</string>
+    <string name="statistics_completion_rate">Teljesítési arány</string>
+    <string name="statistics_percent">%1$d%%</string>
+</resources>

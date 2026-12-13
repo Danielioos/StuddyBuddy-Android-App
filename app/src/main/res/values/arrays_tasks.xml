@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="task_status_filters">
+        <item>@string/filter_all_tasks</item>
+        <item>@string/filter_open_tasks</item>
+        <item>@string/filter_completed_tasks</item>
+    </string-array>
+    <string-array name="task_sort_options">
+        <item>@string/sort_due_date</item>
+        <item>@string/sort_priority</item>
+    </string-array>
+    <string-array name="task_priorities">
+        <item>@string/priority_low</item>
+        <item>@string/priority_medium</item>
+        <item>@string/priority_high</item>
+    </string-array>
+</resources>

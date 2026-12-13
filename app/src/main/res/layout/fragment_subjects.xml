@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="@dimen/screen_padding"
+    android:background="@color/background">
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/small_padding"
+        android:layout_marginBottom="@dimen/small_padding"
+        android:text="@string/subjects_title"
+        android:textColor="@color/text_primary"
+        android:textSize="@dimen/text_title"
+        android:textStyle="bold" />
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/large_margin"
+        android:text="@string/subjects_subtitle"
+        android:textColor="@color/text_secondary"
+        android:textSize="@dimen/text_small" />
+
+    <EditText
+        android:id="@+id/editSearchSubject"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginBottom="@dimen/medium_margin"
+        android:autofillHints="none"
+        android:background="@drawable/bg_subject_card"
+        android:hint="@string/search_subject_hint"
+        android:inputType="text"
+        android:paddingStart="@dimen/medium_padding"
+        android:paddingEnd="@dimen/medium_padding"
+        android:singleLine="true"
+        android:textColor="@color/text_primary"
+        android:textColorHint="#757575"
+        android:textSize="@dimen/text_normal"
+        tools:ignore="VisualLintTextFieldSize" />
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerSubjects"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:paddingTop="@dimen/small_padding"
+        android:paddingBottom="@dimen/small_padding" />
+    <Button
+        android:id="@+id/buttonAddSubject"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/button_height"
+        android:layout_marginTop="@dimen/medium_margin"
+        android:backgroundTint="@color/primary"
+        android:text="@string/add_subject"
+        android:textAllCaps="false"
+        android:textColor="@color/white"
+        android:textSize="@dimen/text_normal"
+        android:textStyle="bold"
+        tools:ignore="VisualLintButtonSize" />
+</LinearLayout>
